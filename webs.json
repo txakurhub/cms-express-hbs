@@ -1,0 +1,16 @@
+{
+  "webs": [
+    {
+      "id": "main",
+      "file": "web/main.html"
+    },
+    {
+      "id": "contacto",
+      "file": "web/contacto.html"
+    },
+    {
+      "id": "empresa",
+      "file": "web/empresa.html"
+    }
+  ]
+}

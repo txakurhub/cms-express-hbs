@@ -1,0 +1,39 @@
+<h1>Panel de Admin</h1>
+
+<section class="new-page-section">
+    <div class="section-title">
+        <h2>Crear nueva página</h2>
+    </div>
+    <div class="form-group">
+        <input type="text" id="newPage" placeholder="Título de la página">
+        <textarea name="Contenido de la página" id="newContent"></textarea>
+        <button type="submit" id="createBtn" class="btn-primary">Crear</button>
+    </div>
+</section>
+
+
+
+<section class="list-section">
+    <div class="section-title">
+        <h2>Páginas existentes</h2>
+    </div>
+    <div id="pagesList" class="pages-list">
+    </div>
+</section>
+
+<div id="editModal" style="display:none;" class="modal">
+    <div class="modal-content">
+        <div class="section-title">
+            <h2>Editar página</h2>
+        </div>
+        <span id="editRoute"></span>
+        <textarea id="editContent"></textarea>
+        <div class="modal-buttons">
+            <button id="saveBtn" class="btn-primary">Guardar</button>
+            <button id="cancelBtn" class="btn-secondary">Cancelar</button>
+        </div>
+    </div>
+</div>
+
+<script src="/js/myWebComponent.js"></script>
+<script src="/js/admin.js"></script>

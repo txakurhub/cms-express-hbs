@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de CMS - Prueba Técnica</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a1a1a;
+            --secondary: #666;
+            --accent: #4a90e2;
+            --bg: #fafafa;
+            --card-bg: #fff;
+            --border: #e0e0e0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background: var(--bg);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0 2rem;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            color: var(--secondary);
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .tech-stack {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .tech-tag {
+            padding: 0.25rem 0.75rem;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-size: 0.875rem;
+            color: var(--secondary);
+        }
+
+        .video-grid {
+            display: grid;
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .video-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .video-info {
+            padding: 1.5rem;
+        }
+
+        .video-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .video-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: var(--bg);
+            border-radius: 50%;
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--secondary);
+        }
+
+        .video-title {
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: var(--primary);
+            flex: 1;
+        }
+
+        .video-description {
+            color: var(--secondary);
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 1rem;
+        }
+
+        .video-topics {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .topic {
+            padding: 0.2rem 0.6rem;
+            background: var(--bg);
+            border-radius: 3px;
+            font-size: 0.8rem;
+            color: var(--secondary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem 0 2rem;
+            margin-top: 4rem;
+            border-top: 1px solid var(--border);
+            color: var(--secondary);
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .video-info {
+                padding: 1rem;
+            }
+        }
+
+        /* Modo oscuro automático */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #e0e0e0;
+                --secondary: #999;
+                --accent: #5a9fd4;
+                --bg: #0a0a0a;
+                --card-bg: #141414;
+                --border: #2a2a2a;
+            }
+
+            .video-wrapper {
+                background: #0a0a0a;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Desarrollo de Sistema CMS</h1>
+            <p class="subtitle">Prueba técnica: Administrador de páginas web dinámicas</p>
+            <div class="tech-stack">
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">Express</span>
+                <span class="tech-tag">Handlebars</span>
+                <span class="tech-tag">REST API</span>
+                <span class="tech-tag">JavaScript</span>
+            </div>
+        </header>
+
+        <main class="video-grid">
+            <!-- Video 1 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/-kSvXREmenA" title="Setup inicial + myweb.js"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">1</span>
+                        <h2 class="video-title">Setup inicial + myweb.js</h2>
+                    </div>
+                    <p class="video-description">
+                        Configuración del entorno de desarrollo, inicialización del proyecto Node.js y creación del
+                        módulo principal myweb.js. Este componente maneja la administración de rutas y el sistema de
+                        archivos para el CMS.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">npm init</span>
+                        <span class="topic">Estructura de proyecto</span>
+                        <span class="topic">Módulo principal</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 2 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/Igcm31U83ek" title="index.js + plantillas iniciales"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">2</span>
+                        <h2 class="video-title">index.js (servidor) + plantillas iniciales</h2>
+                    </div>
+                    <p class="video-description">
+                        Implementación del servidor Express, configuración de Handlebars como motor de plantillas y
+                        definición de las rutas principales del sistema.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">Express setup</span>
+                        <span class="topic">Handlebars</span>
+                        <span class="topic">Routing</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 3 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/nTYWK5YkL_c" title="mywebcomponent"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">3</span>
+                        <h2 class="video-title">MyWebComponent</h2>
+                    </div>
+                    <p class="video-description">
+                        Desarrollo del componente JavaScript cliente que consume la REST API. Implementación usando el
+                        patrón Object Literal Module para gestionar las operaciones CRUD desde el frontend.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">JavaScript OOP</span>
+                        <span class="topic">Fetch API</span>
+                        <span class="topic">Module pattern</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 4 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/GRfpwe012yg" title="admin.js"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">4</span>
+                        <h2 class="video-title">Admin.js</h2>
+                    </div>
+                    <p class="video-description">
+                        Construcción de la interfaz de administración. Implementación de la UI para listar, crear,
+                        editar y eliminar páginas dinámicamente utilizando el componente JavaScript creado
+                        anteriormente.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">Admin UI</span>
+                        <span class="topic">DOM manipulation</span>
+                        <span class="topic">Event handling</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 5 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/6IdMGaCXBZw" title="Debugging I"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">5</span>
+                        <h2 class="video-title">Debugging I</h2>
+                    </div>
+                    <p class="video-description">
+                        Primera sesión de debugging. Identificación y resolución de problemas en la comunicación entre
+                        el servidor y el cliente, ajustes en las rutas de la API.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">Error handling</span>
+                        <span class="topic">API debugging</span>
+                        <span class="topic">Console debugging</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 6 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/Mau2vEviX1E" title="Debugging II"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">6</span>
+                        <h2 class="video-title">Debugging II</h2>
+                    </div>
+                    <p class="video-description">
+                        Continuación del proceso de debugging. Corrección de problemas en el manejo de archivos,
+                        persistencia de datos y validación de entradas en el sistema.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">File system issues</span>
+                        <span class="topic">Data persistence</span>
+                        <span class="topic">Input validation</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 7 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/ezl3eBxdUXU" title="Debugging III + estilos"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">7</span>
+                        <h2 class="video-title">Debugging III + Estilos</h2>
+                    </div>
+                    <p class="video-description">
+                        Resolución final de bugs y aplicación de estilos CSS al panel de administración. Mejoras en la
+                        experiencia de usuario y la interfaz visual del sistema.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">CSS styling</span>
+                        <span class="topic">UX improvements</span>
+                        <span class="topic">Final fixes</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Video 8 -->
+            <article class="video-card">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/sUt5qA0pnpI" title="Demo + estilos finales"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <div class="video-header">
+                        <span class="video-number">8</span>
+                        <h2 class="video-title">Demo + Estilos finales</h2>
+                    </div>
+                    <p class="video-description">
+                        Demostración completa del CMS funcionando. Creación, edición y eliminación de páginas en tiempo
+                        real, navegación por las rutas dinámicas y revisión final del código desarrollado.
+                    </p>
+                    <div class="video-topics">
+                        <span class="topic">Full demo</span>
+                        <span class="topic">Final testing</span>
+                        <span class="topic">Project overview</span>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <footer>
+            <p>Prueba técnica desarrollada siguiendo los requerimientos del proyecto CMS con Node.js</p>
+        </footer>
+    </div>
+</body>
+
+</html>
